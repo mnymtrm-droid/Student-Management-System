@@ -1,0 +1,206 @@
+/* General Page */
+body {
+background: #f4f2fa;
+font-family: Arial, sans-serif;
+color: #333;
+}
+
+/* Main Card */
+.main-card {
+    background: #ffffff;
+    max-width: 850px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(104, 66, 181, 0.12);
+    border: 1px solid #eee7ff;
+}
+
+/* Header */
+.icon-box {
+width: 75px;
+height: 75px;
+background: #eee7ff;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 38px;
+margin: 0 auto 15px;
+}
+
+h2 {
+color: #5630a8;
+font-weight: bold;
+}
+
+.section-title {
+color: #5630a8;
+font-weight: bold;
+margin-bottom: 18px;
+}
+
+/* Inputs */
+.form-label {
+font-weight: 600;
+color: #444;
+}
+
+.form-control {
+padding: 12px;
+border: 1px solid #d8c9f5;
+border-radius: 10px;
+background: #fdfbff;
+}
+
+.form-control:focus {
+border-color: #8054d6;
+box-shadow: 0 0 5px rgba(128, 84, 214, 0.3);
+}
+
+/* Add Student Button */
+.add-btn {
+background: linear-gradient(135deg, #8054d6, #5931a8);
+color: white;
+padding: 13px;
+border: none;
+border-radius: 10px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.add-btn:hover {
+background: #5931a8;
+color: white;
+}
+
+.grace-btn {
+    background: linear-gradient(135deg, #9bb7e8, #718fc9);
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.grace-btn:hover {
+    background: #617fb9;
+    color: white;
+}
+
+/* Students Table */
+.table {
+    vertical-align: middle;
+    background: white;
+    width: 100%;
+    table-layout: fixed;
+    font-size: 12px;
+}
+
+.table th,
+.table td {
+    padding: 8px 3px;
+    text-align: center;
+    overflow-wrap: break-word;
+}
+.table th:first-child,
+.table td:first-child {
+    width: 18%;
+    white-space: nowrap;
+}
+.table thead th {
+    background: linear-gradient(135deg, #8054d6, #5931a8);
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+/* Error Message */
+#errorMessage {
+color: #dc3545;
+font-weight: bold;
+text-align: center;
+}
+
+/* Grace Report */
+#graceReport {
+background: #f8f4ff;
+border: 1px solid #e5d8ff;
+border-radius: 15px;
+padding: 18px;
+box-shadow: 0 4px 12px rgba(104, 66, 181, 0.08);
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+.main-card {
+padding: 20px 15px;
+}
+h2 {
+    font-size: 23px;
+}
+
+}
+/* Project Header */
+.project-header {
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 30px !important;
+    box-shadow: 0 4px 15px rgba(104, 66, 181, 0.12);
+}
+
+.study-banner {
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: contain;
+    display: block;
+    border-radius: 18px 18px 0 0;
+}
+
+.title-banner {
+    background: linear-gradient(135deg, #8054d6, #5931a8);
+    padding: 20px 10px;
+    color: white;
+    border-radius: 0 0 18px 18px;
+}
+
+.title-banner h2 {
+    color: white;
+    font-weight: bold;
+}
+
+.title-banner p {
+    color: #eee7ff;
+    margin-bottom: 0;
+}
+
+.title-banner .icon-box {
+    background: white;
+}
+/* Grace Report Table */
+#graceReport .table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+#graceReport .table th,
+#graceReport .table td {
+    padding: 8px 5px;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+    font-size: 12px;
+}
+#graceReport .table th:first-child,
+#graceReport .table td:first-child {
+    width: 35%;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    font-size: 11px;
+}
